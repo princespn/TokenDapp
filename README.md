@@ -1,10 +1,3 @@
-# TokenPresaleApp
-
-A decentralized application (dApp) for managing a **token presale**.  
-It combines **Solidity smart contracts** with a **Vite-powered frontend** to allow users to securely purchase tokens before the official launch.
-
----
-
 ## Tech Stack
 
 - **Smart Contracts:** Solidity (ERC-20, presale logic)
@@ -19,7 +12,7 @@ It combines **Solidity smart contracts** with a **Vite-powered frontend** to all
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/strip-org2/TokenDapp.git
+git clone https://github.com/princespn/TokenDapp.git
 cd TokenDapp
 ```
 
@@ -72,5 +65,3 @@ Planned features:
 - **Security**
   - Slashing protection.
   - Audit-ready architecture.
-
-This will allow us to transition from **token distribution** → **long-term ecosystem utility**.
